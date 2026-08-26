@@ -2,7 +2,8 @@ function Demo(){
 
     return (
         <>
-        Hello I'm Learning React.
+        <h1>Harshit Mishra</h1>
+        <p>UIT, Prayagraj</p>
         </>
     );
 }
